@@ -1,7 +1,7 @@
 # 羊毛团公开资料快照
 
 > 这是网站公开资料的快照。没有明确额度或当前条件时，记为未核实。
-> 最新核验日期（单项见下文）: 2026-12-10
+> 最新核验日期（单项见下文）: 2026-12-09
 > [原始公开索引](https://ymtuan.live/llms.txt)
 
 ## 免费 AI 目录
@@ -32,32 +32,8 @@
 - [华为云码道 · 每日签到 50/100/150 分](https://ymtuan.live/free-ai#huawei-codearts-checkin) — 已升级到积分计费模式的个人版用户每日签到：体验版/轻享版 50 分、畅享版/优享版 100 分、尊享版 150 分；当日领取当日有效，逾期自动失效。活动期 2026-10-27 至 12-31 23:59（UTC+8）。
   华为云码道积分计费模式个人版用户 · 码道 IDE/插件右上角「限时福利→每日领取」，或控制台/桌面端/网页端/小程序「活动福利→每日领取」；当天领取当天用。 · [官方规则](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) · 核验: 2026-12-06
 
-- [Meoo · 每日登录赠分（免费档 500）](https://ymtuan.live/free-ai#meoo-daily) — 官方定价页：所有用户每日首次登录赠积分，按档 FREE 500 / Lite 1000 / Pro 1500 / Max 2000；免费档实为每日 500，不是 2000。套餐随赠积分每月发放、一个月有效；积分包增购仅限付费档。
-  Meoo 所有用户 · 每日首次登录自动到账；免费档按每日 500 规划用量，需要更多看是否升档。 · [官方规则](https://docs.meoo.com/pricing) · 核验: 2026-12-10
-
-- [果办 OfficeAce · 首次注册 300 分](https://ymtuan.live/free-ai#officeace-newuser) — 官方活动页（11.11 促销框架）实读：个人体验版核心权益含「首次注册 300 积分（限时）」；体验版 ¥0.00 免费体验。属限时权益，活动页未写截止日期。
-  首次注册果办 OfficeAce 的用户 · 注册果办 OfficeAce（小程序/客户端）领取首次注册 300 积分；与每日登录 50 分是两笔独立权益。 · [官方规则](https://activity.huaweicloud.com/1111_promotion/index.html) · 核验: 2026-12-10
-
-- [OfficeAce · 每日登录 50 分](https://ymtuan.live/free-ai#officeace-login) — 官方活动页（11.11 促销框架）实读：个人体验版核心权益含「每日登录 50 积分/天，当日有效（限时）」，另每日可 AI 创作 2 张图片、可自定义 2 个 PPT 模板；体验版 ¥0.00 免费。轻享版 ¥39/月 每月 800 积分 + 每日登录 50（限时）。活动页未写截止日期。
-  OfficeAce 免费档用户 · 在果办 OfficeAce 小程序/客户端每日登录领 50 积分当天用；属限时活动，尽早使用。 · [官方规则](https://activity.huaweicloud.com/1111_promotion/index.html) · 核验: 2026-12-10
-
-- [Perch · Starter 每月 20 USD 等值用量](https://ymtuan.live/free-ai#perch-starter) — 免费 Starter 档每月提供最高 20 USD 等值产品内用量（FAQ 以 20000 PT 计），不是现金也不是外部 API 额度。
-  Perch Starter 免费档 · 用 Starter 档跑产品内功能，每月额度看 PT 用量。 · [官方规则](https://www.perchai.app/pricing) · 核验: 2026-12-10
-
 - [微信 CloudBase · AI 成长计划 10 亿](https://ymtuan.live/free-ai#wechat-cloudbase-aigrowth) — 二期至 12-31：报名成功且通过对应小程序/云开发来源获 10 亿额度、6 个月有效，限指定来源，不是通用 API 或编程助手额度。
   二期报名成功并对应小程序/云开发来源 · 走指定小程序/云开发渠道报名，成功后看 6 个月有效期。 · [官方规则](https://docs.cloudbase.net/ai/ai-inspire-plan) · 核验: 2026-12-07
-
-- [Kilo Code · Auto Free 免费模型](https://ymtuan.live/free-ai#kilo-code-autofree) — 开源编程 agent（VS Code/CLI/桌面端）的 Auto Free 档自动路由到当期最佳免费模型，无需信用卡、可能限速；别把其他默认后台模型当免费。注意：Auto Free 可能路由到「会记录 prompt 并用于改进服务」的提供商（特别是 NVIDIA 免费端点），官方明示不要提交个人或机密数据。
-  Kilo Code 用户；无需信用卡 · 在模型选择器用 Auto Free 档的免费模型；不要向其提交机密内容，要更稳或更私密换付费或自己 Key。 · [官方规则](https://kilo.ai/docs/getting-started/using-kilo-for-free) · 核验: 2026-12-10
-
-- [讯飞星辰 MaaS · 注册领 X2.6 10 亿 Tokens](https://ymtuan.live/free-ai#xfyun-maas-10b) — 年终钜惠页「注册即享」注册福利区写明：注册即可领 MaaS 星火 X2.6 10 亿 Tokens 开发者权益；该注册福利行未标注有效期（「一年」仅出现在满额实付礼包，不适用于本注册福利），有效期以领取页当期展示为准。活动 2026-11-17 开启。与满额实付礼包、邀请、企业试用是各自独立的权益。
-  讯飞星辰 MaaS 活动页报名用户 · 活动页注册福利区领 MaaS 星火 X2.6 10 亿 Tokens；属注册即领，无需购买、不占满额礼包，有效期以领取页为准。 · [官方规则](https://www.xfyun.cn/activities/promotion) · 核验: 2026-12-07
-
-- [QuWork · 注册 1000 积分 + 每日签到 100](https://ymtuan.live/free-ai#quwork-newuser) — 新用户注册登录即领 1000 积分，可抵扣全部模型调用；每日签到再领 100 积分。邀请码兑换为另一套权益。
-  QuWork 新注册用户 · 下载 QuWork 客户端注册登录即得 1000 积分；每日签到领 100。 · [官方规则](https://quwork.cn/) · 核验: 2026-12-10
-
-- [AutoClaw · 小红书分享领 10M Tokens](https://ymtuan.live/free-ai#autoclaw-xhs-share) — 官方资讯页（11-30 发布）：关注 AutoClaw 官方小红书号，发布一篇笔记分享真实使用体验，即可获得 10M Tokens（1,000 积分）。公告未注明结束日期、名额与发放时效，活动随官方资讯页更新为准。
-  AutoClaw 用户（需真实使用并有小红书账号） · 先用 AutoClaw 做一件实事，关注其小红书官方号并发一篇真实体验笔记，再按公告领取奖励；发放进度以官方号回复为准。 · [官方规则](https://autoclaw.zhipuai.cn/blog/news/) · 核验: 2026-12-10
 
 ## 公开文章链接
 

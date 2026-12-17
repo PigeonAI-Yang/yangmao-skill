@@ -1,7 +1,7 @@
 # YangMao public catalog snapshot
 
 > This is a snapshot of the public site. Treat unspecified quotas or current terms as unverified.
-> Latest verification date (see individual entries): 2026-12-10
+> Latest verification date (see individual entries): 2026-12-09
 > [Public source index](https://ymtuan.live/en/llms.txt)
 
 ## Free AI directory
@@ -32,32 +32,8 @@
 - [Huawei Cloud CodeArts · 50/100/150/day check-in](https://ymtuan.live/en/free-ai#huawei-codearts-checkin) — Personal-plan users on credit billing check in daily: 50 credits for Trial/Lite, 100 for Plus, 150 for Premium — same-day validity, expiring automatically if unused. Campaign runs Oct 27 to Dec 31, 2026 23:59 (UTC+8).
   Huawei Cloud CodeArts personal-plan users on credit billing · Claim under Limited-time Benefits → Daily Claim in the CodeArts IDE/plugin header, or Activity Benefits → Daily Claim in the console, desktop, web or mini-program; credits are valid the same day. · [Official terms](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) · Verified: 2026-12-06
 
-- [Meoo · daily login credits (500 free tier)](https://ymtuan.live/en/free-ai#meoo-daily) — Official pricing: every user gets credits on first login each day by tier — FREE 500 / Lite 1,000 / Pro 1,500 / Max 2,000; the free tier is 500 a day, not 2,000. Subscription grants are monthly with one-month validity; credit-pack top-ups are paid tiers only.
-  All Meoo users · Credited on first login each day; plan around 500/day on the free tier, or consider upgrading for more. · [Official terms](https://docs.meoo.com/pricing) · Verified: 2026-12-10
-
-- [OfficeAce · 300 first-signup credits](https://ymtuan.live/en/free-ai#officeace-newuser) — The official campaign page (11.11 promo frame) lists 300 first-signup credits (time-limited) among the Personal trial tier benefits; the trial tier itself is ¥0. It is a time-limited benefit and the page states no end date.
-  First-time OfficeAce registrations · Register for OfficeAce (mini-program/client) for the 300 first-signup credits; separate from the 50-per-day login credits. · [Official terms](https://activity.huaweicloud.com/1111_promotion/index.html) · Verified: 2026-12-10
-
-- [OfficeAce · 50/day login credits](https://ymtuan.live/en/free-ai#officeace-login) — The official campaign page (11.11 promo frame) states the Personal trial tier includes 50 credits per daily login, same-day valid (time-limited), plus 2 AI-generated images and 2 custom PPT templates per day; the trial tier itself costs ¥0. The Lite plan is ¥39/month with 800 monthly credits plus the daily 50 (time-limited). No end date is stated on the page.
-  OfficeAce free-tier users · Log in daily in the OfficeAce mini-program or client to claim 50 credits and use them the same day; it is time-limited, so use them early. · [Official terms](https://activity.huaweicloud.com/1111_promotion/index.html) · Verified: 2026-12-10
-
-- [Perch · Starter ~USD 20/month in-product](https://ymtuan.live/en/free-ai#perch-starter) — The free Starter tier gives up to USD 20/month of in-product usage (counted as 20,000 PT in the FAQ) — not cash or external API quota.
-  Perch Starter free tier · Run in-product features on Starter; watch monthly PT usage. · [Official terms](https://www.perchai.app/pricing) · Verified: 2026-12-10
-
 - [WeChat CloudBase · AI growth plan 1B](https://ymtuan.live/en/free-ai#wechat-cloudbase-aigrowth) — Phase 2 to Dec 31: approved registrants via the designated mini-program/cloud-dev channel get 1B credits valid 6 months, limited to that source — not a general API or coding-assistant quota.
   Phase-2 registrants via designated mini-program/cloud-dev source · Register via the designated mini-program/cloud-dev channel; check the 6-month validity once approved. · [Official terms](https://docs.cloudbase.net/ai/ai-inspire-plan) · Verified: 2026-12-07
-
-- [Kilo Code · Auto Free models](https://ymtuan.live/en/free-ai#kilo-code-autofree) — The open-source agent's Auto Free tier auto-routes to the best currently free model with no card and possible rate limits; do not treat other default backend models as free. Note: Auto Free may route to providers that record prompts and use them to improve their services (the NVIDIA free endpoints in particular) — the official docs say not to submit personal or confidential data.
-  Kilo Code users; no credit card · Use Auto Free models in the selector; do not submit confidential content — switch to paid or your own key for steadier or more private service. · [Official terms](https://kilo.ai/docs/getting-started/using-kilo-for-free) · Verified: 2026-12-10
-
-- [iFlytek MaaS · sign-up X2.6 1B tokens](https://ymtuan.live/en/free-ai#xfyun-maas-10b) — The year-end promo sign-up benefit states: register to claim the MaaS Spark X2.6 1B-token developer benefit. The sign-up row does not specify a validity period (one year only appears on a separate paid top-up gift, not this benefit) — actual validity per the claim page. Campaign opened 2026-11-17; separate from spend-tier gifts, referrals, enterprise trials.
-  Registrants on the iFlytek MaaS campaign page · Claim the MaaS Spark X2.6 1B tokens in the sign-up section — free on registration, no purchase, does not consume the spend-tier gift; validity per the claim page. · [Official terms](https://www.xfyun.cn/activities/promotion) · Verified: 2026-12-07
-
-- [QuWork · 1,000 signup credits + 100 daily check-in](https://ymtuan.live/en/free-ai#quwork-newuser) — New users receive 1,000 credits on signup, usable for all model calls; daily check-in gives another 100 credits. Invite-code redemption is a separate benefit.
-  New QuWork registrations · Download the QuWork client and register to receive 1,000 credits; check in daily for 100 more. · [Official terms](https://quwork.cn/) · Verified: 2026-12-10
-
-- [AutoClaw · 10M tokens for a Xiaohongshu post](https://ymtuan.live/en/free-ai#autoclaw-xhs-share) — Official news page (posted Nov 30): follow AutoClaw's official Xiaohongshu account and publish one note sharing your genuine usage experience to receive 10M tokens (1,000 credits). No end date, quota or delivery timeline is stated; the campaign is governed by updates on the official news page.
-  AutoClaw users with a Xiaohongshu account · Use AutoClaw for real work first, follow its official Xiaohongshu account, publish one honest experience note, then claim per the announcement; payout follows the official account's replies. · [Official terms](https://autoclaw.zhipuai.cn/blog/news/) · Verified: 2026-12-10
 
 ## Published article links
 
