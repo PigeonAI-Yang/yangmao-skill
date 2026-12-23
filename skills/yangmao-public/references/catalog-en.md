@@ -1,7 +1,7 @@
 # YangMao public catalog snapshot
 
 > This is a snapshot of the public site. Treat unspecified quotas or current terms as unverified.
-> Latest verification date (see individual entries): 2026-12-09
+> Latest verification date (see individual entries): 2026-12-07
 > [Public source index](https://ymtuan.live/en/llms.txt)
 
 ## Free AI directory
@@ -13,12 +13,6 @@
 
 - [ZCode · Weekend Build](https://ymtuan.live/en/free-ai#zcode-weekend-build) — The latest verified round was the Nov 27 weekend: 300M GLM-5.3-Flash tokens per successful claim, first come first served, usable Nov 27 23:00 – Nov 30 09:00 Beijing time, claimed via the ZCode 4.0+ in-app popup, once per account and device — that round has now ended; the Nov 20 round was 500M. Weekend rounds roll weekly; check the Weekend Build card in the app for each new round.
   ZCode desktop app · Sign in to the ZCode app and open the Weekend Build card. After claiming, choose Start Plan and GLM-5.3-Flash in model settings. · [Official terms](https://x.com/zcode_ai/status/2126319898653761700) · Verified: 2026-11-28
-
-- [SenseTime Raccoon · launch bonus up to 6,000 credits](https://ymtuan.live/en/free-ai#raccoon-newuser-bonus) — Per the official points rules "launch gifts": registering after the new points system launched automatically grants 3,000 bonus credits; logging in on a specified-or-newer desktop client version grants another 3,000 (older versions do not trigger it, but upgrading and logging in again does). Both are bonus credits valid 1 year from issue, cleared on expiry; the signup gift does not stack with the pre-launch veteran rebate, the desktop bonus can stack with either, capped at 6,000 per account. It is a time-limited campaign with no stated end date.
-  New SenseTime Raccoon signups (desktop-login bonus needs the specified version) · Sign up for an automatic 3,000 credits; then log in once on a specified-or-newer desktop client to reach the 6,000 cap. Bonus credits cover standard-model usage — spend them within a year. · [Official terms](https://docs.xiaohuanxiong.com/xh/guide/points.html) · Verified: 2026-12-09
-
-- [Qiniu Conatus free model](https://ymtuan.live/en/free-ai#qiniu-conatus-daily) — Official campaign page: verified users get 100M free tokens per day (raised to 1B/day after any single settled top-up over ¥100 — multiple top-ups do not stack), shared across all API keys on the account, resetting at Beijing 00:00 with no carryover. This round is free-quota only: exhausted requests are refused without touching balance, resource packs, subscriptions or points, and nothing switches to a paid model. The campaign runs Oct 24 – Dec 31, 2026 23:59 and stops after it ends.
-  Logged-in, real-name Qiniu accounts in good standing · Verify your account in the console, create an API key and call model ID qiniu/conatus-free; note the upgrade to 1B/day needs a single settled top-up over ¥100 — buying resource packs or subscriptions does not count. · [Official terms](https://www.qiniu.com/ai/free-models/conatus-2026) · Verified: 2026-12-09
 
 - [Tencent Cloud TokenHub · 1M new-user tokens](https://ymtuan.live/en/free-ai#tencent-tokenhub-newuser) — The new-user free trial quota is shared at the root-account level: 1M tokens each for language/multimodal-understanding models, 50 credits for video generation, 100 credits per Hunyuan-3D model, covering Hy4 flash, Kimi, MiniMax, DeepSeek-V4.1, GLM-5.3 and more; claimable once per model per account; the campaign runs to Dec 31 — claim-by and end dates are separate.
   [YangMao step-by-step guide](https://ymtuan.live/en/blog/tencent-tokenhub-newuser) · New Tencent Cloud TokenHub users · Enable and claim in the console/model square; the quota is shared at root-account level — 1M tokens total for language models, not 1M per model. · [Official terms](https://cloud.tencent.com/document/product/1823/130053) · Verified: 2026-12-05

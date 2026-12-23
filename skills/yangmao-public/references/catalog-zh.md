@@ -1,7 +1,7 @@
 # 羊毛团公开资料快照
 
 > 这是网站公开资料的快照。没有明确额度或当前条件时，记为未核实。
-> 最新核验日期（单项见下文）: 2026-12-09
+> 最新核验日期（单项见下文）: 2026-12-08
 > [原始公开索引](https://ymtuan.live/llms.txt)
 
 ## 免费 AI 目录
@@ -13,12 +13,6 @@
 
 - [ZCode · Weekend Build 周末额度](https://ymtuan.live/free-ai#zcode-weekend-build) — 已核实的最近一期为 11 月 27 日周末场：每次成功领取 3 亿 GLM-5.3-Flash Tokens，先到先得，使用时间为北京时间 11/27 23:00 至 11/30 09:00，ZCode 4.0+ 应用弹窗领取，每账号及设备限一次；该期现已结束。11 月 20 日旧场为 5 亿。周末场按周滚动，新一期额度与使用时间以客户端 Weekend Build 卡为准。
   ZCode 客户端 · 登录 ZCode 客户端，打开 Weekend Build 活动卡。领取后在模型设置中选择 Start Plan 和 GLM-5.3-Flash。 · [官方规则](https://x.com/zcode_ai/status/2126319898653761700) · 核验: 2026-11-28
-
-- [商汤小浣熊 · 上线礼包最高 6000 积分](https://ymtuan.live/free-ai#raccoon-newuser-bonus) — 官方积分规则「上线礼包」：新积分体系上线后注册成功自动获 3000 奖励积分；用指定版本以上桌面端登录再获 3000（旧版本不触发，升级后再次登录可补）。两类礼包同属奖励积分，自到账起 1 年有效、到期清零；注册礼包与上线前注册的老用户回馈不可重复，桌面端奖励可与之叠加，每账号上限 6000。属阶段性活动，规则未写截止日期。
-  商汤小浣熊新注册用户（桌面端奖励需指定版本） · 注册即自动到账 3000；再用指定版本以上桌面端登录一次补足到 6000 上限。奖励积分限标准模型用量，1 年内用完。 · [官方规则](https://docs.xiaohuanxiong.com/xh/guide/points.html) · 核验: 2026-12-09
-
-- [七牛 Conatus 免费模型](https://ymtuan.live/free-ai#qiniu-conatus-daily) — 官方活动页：实名认证用户每日 1 亿 Token 免费额度（任意一笔大于 100 元且已到账的充值后提升至每日 10 亿，多笔不累计），同一账号下所有 API Key 共享，北京时间每日 0 点重置、当日未用不结转。本期只支持免费额度：用尽直接拒绝请求，不扣余额、资源包、订阅或积分，也不自动切付费模型。活动期 2026-10-24 至 2026-12-31 23:59，结束后停止调用。
-  登录、实名且未受风控的七牛账号 · 控制台完成实名认证，创建 API Key，用模型 ID qiniu/conatus-free 调用；留意充值提升额度的门槛是单笔大于 100 元的到账充值，买资源包或订阅不算。 · [官方规则](https://www.qiniu.com/ai/free-models/conatus-2026) · 核验: 2026-12-09
 
 - [腾讯云 TokenHub · 新人 100 万 tokens](https://ymtuan.live/free-ai#tencent-tokenhub-newuser) — 新用户免费体验额度在主账号维度共享：语言/多模态理解模型各 100 万 tokens、视频生成 50 积分、混元生 3D 各模型 100 积分，覆盖 Hy4 flash、Kimi、MiniMax、DeepSeek-V4.1、GLM-5.3 等；每账号每模型仅领一次；本期至 12-31，领取有效期和活动截止分写。
   [羊毛团操作教程](https://ymtuan.live/blog/tencent-tokenhub-newuser) · 腾讯云 TokenHub 新用户 · 在控制台/模型广场开通领取；额度主账号共享，语言模型共 100 万 tokens，不是每款模型各 100 万。 · [官方规则](https://cloud.tencent.com/document/product/1823/130053) · 核验: 2026-12-05
