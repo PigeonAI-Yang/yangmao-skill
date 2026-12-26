@@ -17,9 +17,6 @@
 - [腾讯云 TokenHub · 新人 100 万 tokens](https://ymtuan.live/free-ai#tencent-tokenhub-newuser) — 新用户免费体验额度在主账号维度共享：语言/多模态理解模型各 100 万 tokens、视频生成 50 积分、混元生 3D 各模型 100 积分，覆盖 Hy4 flash、Kimi、MiniMax、DeepSeek-V4.1、GLM-5.3 等；每账号每模型仅领一次；本期至 12-31，领取有效期和活动截止分写。
   [羊毛团操作教程](https://ymtuan.live/blog/tencent-tokenhub-newuser) · 腾讯云 TokenHub 新用户 · 在控制台/模型广场开通领取；额度主账号共享，语言模型共 100 万 tokens，不是每款模型各 100 万。 · [官方规则](https://cloud.tencent.com/document/product/1823/130053) · 核验: 2026-12-05
 
-- [华为云 · 技能赛报名积分](https://ymtuan.live/free-ai#huawei-xhs-contest) — 仅报名参赛者：官方页（12-01 更新）报名期 2026-11-11 至 11-29，报名得 2000 积分、报名后新开通码道服务再得 3000；参赛者每日签到 100 积分，活动期至 12-05。两项活动均已结束（12-05 为最后签到日），已领取积分可用至 2026-12-26 23:59。不再对新用户开放。
-  华为云小红书技能赛报名者 · 活动已结束；已领积分在码道 IDE/网页端可用至 12-26。 · [官方规则](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html) · 核验: 2026-12-06
-
 - [华为云码道 · 每日签到 50/100/150 分](https://ymtuan.live/free-ai#huawei-codearts-checkin) — 已升级到积分计费模式的个人版用户每日签到：体验版/轻享版 50 分、畅享版/优享版 100 分、尊享版 150 分；当日领取当日有效，逾期自动失效。活动期 2026-10-27 至 12-31 23:59（UTC+8）。
   华为云码道积分计费模式个人版用户 · 码道 IDE/插件右上角「限时福利→每日领取」，或控制台/桌面端/网页端/小程序「活动福利→每日领取」；当天领取当天用。 · [官方规则](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) · 核验: 2026-12-06
 
