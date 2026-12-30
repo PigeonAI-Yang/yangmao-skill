@@ -17,9 +17,6 @@
 - [腾讯云 TokenHub · 新人 100 万 tokens](https://ymtuan.live/free-ai#tencent-tokenhub-newuser) — 新用户免费体验额度在主账号维度共享：语言/多模态理解模型各 100 万 tokens、视频生成 50 积分、混元生 3D 各模型 100 积分，覆盖 Hy4 flash、Kimi、MiniMax、DeepSeek-V4.1、GLM-5.3 等；每账号每模型仅领一次；本期至 12-31，领取有效期和活动截止分写。
   [羊毛团操作教程](https://ymtuan.live/blog/tencent-tokenhub-newuser) · 腾讯云 TokenHub 新用户 · 在控制台/模型广场开通领取；额度主账号共享，语言模型共 100 万 tokens，不是每款模型各 100 万。 · [官方规则](https://cloud.tencent.com/document/product/1823/130053) · 核验: 2026-12-05
 
-- [华为云码道 · 每日签到 50/100/150 分](https://ymtuan.live/free-ai#huawei-codearts-checkin) — 已升级到积分计费模式的个人版用户每日签到：体验版/轻享版 50 分、畅享版/优享版 100 分、尊享版 150 分；当日领取当日有效，逾期自动失效。活动期 2026-10-27 至 12-31 23:59（UTC+8）。
-  华为云码道积分计费模式个人版用户 · 码道 IDE/插件右上角「限时福利→每日领取」，或控制台/桌面端/网页端/小程序「活动福利→每日领取」；当天领取当天用。 · [官方规则](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) · 核验: 2026-12-06
-
 - [微信 CloudBase · AI 成长计划 10 亿](https://ymtuan.live/free-ai#wechat-cloudbase-aigrowth) — 二期至 12-31：报名成功且通过对应小程序/云开发来源获 10 亿额度、6 个月有效，限指定来源，不是通用 API 或编程助手额度。
   二期报名成功并对应小程序/云开发来源 · 走指定小程序/云开发渠道报名，成功后看 6 个月有效期。 · [官方规则](https://docs.cloudbase.net/ai/ai-inspire-plan) · 核验: 2026-12-07
 
