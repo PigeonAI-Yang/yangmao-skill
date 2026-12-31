@@ -14,12 +14,6 @@
 - [ZCode · Weekend Build 周末额度](https://ymtuan.live/free-ai#zcode-weekend-build) — 已核实的最近一期为 11 月 27 日周末场：每次成功领取 3 亿 GLM-5.3-Flash Tokens，先到先得，使用时间为北京时间 11/27 23:00 至 11/30 09:00，ZCode 4.0+ 应用弹窗领取，每账号及设备限一次；该期现已结束。11 月 20 日旧场为 5 亿。周末场按周滚动，新一期额度与使用时间以客户端 Weekend Build 卡为准。
   ZCode 客户端 · 登录 ZCode 客户端，打开 Weekend Build 活动卡。领取后在模型设置中选择 Start Plan 和 GLM-5.3-Flash。 · [官方规则](https://x.com/zcode_ai/status/2126319898653761700) · 核验: 2026-11-28
 
-- [腾讯云 TokenHub · 新人 100 万 tokens](https://ymtuan.live/free-ai#tencent-tokenhub-newuser) — 新用户免费体验额度在主账号维度共享：语言/多模态理解模型各 100 万 tokens、视频生成 50 积分、混元生 3D 各模型 100 积分，覆盖 Hy4 flash、Kimi、MiniMax、DeepSeek-V4.1、GLM-5.3 等；每账号每模型仅领一次；本期至 12-31，领取有效期和活动截止分写。
-  [羊毛团操作教程](https://ymtuan.live/blog/tencent-tokenhub-newuser) · 腾讯云 TokenHub 新用户 · 在控制台/模型广场开通领取；额度主账号共享，语言模型共 100 万 tokens，不是每款模型各 100 万。 · [官方规则](https://cloud.tencent.com/document/product/1823/130053) · 核验: 2026-12-05
-
-- [微信 CloudBase · AI 成长计划 10 亿](https://ymtuan.live/free-ai#wechat-cloudbase-aigrowth) — 二期至 12-31：报名成功且通过对应小程序/云开发来源获 10 亿额度、6 个月有效，限指定来源，不是通用 API 或编程助手额度。
-  二期报名成功并对应小程序/云开发来源 · 走指定小程序/云开发渠道报名，成功后看 6 个月有效期。 · [官方规则](https://docs.cloudbase.net/ai/ai-inspire-plan) · 核验: 2026-12-07
-
 ## 公开文章链接
 
 ### AI API 省钱

@@ -1,7 +1,7 @@
 # YangMao public catalog snapshot
 
 > This is a snapshot of the public site. Treat unspecified quotas or current terms as unverified.
-> Latest verification date (see individual entries): 2026-12-07
+> Latest verification date (see individual entries): 2026-11-28
 > [Public source index](https://ymtuan.live/en/llms.txt)
 
 ## Free AI directory
@@ -13,12 +13,6 @@
 
 - [ZCode · Weekend Build](https://ymtuan.live/en/free-ai#zcode-weekend-build) — The latest verified round was the Nov 27 weekend: 300M GLM-5.3-Flash tokens per successful claim, first come first served, usable Nov 27 23:00 – Nov 30 09:00 Beijing time, claimed via the ZCode 4.0+ in-app popup, once per account and device — that round has now ended; the Nov 20 round was 500M. Weekend rounds roll weekly; check the Weekend Build card in the app for each new round.
   ZCode desktop app · Sign in to the ZCode app and open the Weekend Build card. After claiming, choose Start Plan and GLM-5.3-Flash in model settings. · [Official terms](https://x.com/zcode_ai/status/2126319898653761700) · Verified: 2026-11-28
-
-- [Tencent Cloud TokenHub · 1M new-user tokens](https://ymtuan.live/en/free-ai#tencent-tokenhub-newuser) — The new-user free trial quota is shared at the root-account level: 1M tokens each for language/multimodal-understanding models, 50 credits for video generation, 100 credits per Hunyuan-3D model, covering Hy4 flash, Kimi, MiniMax, DeepSeek-V4.1, GLM-5.3 and more; claimable once per model per account; the campaign runs to Dec 31 — claim-by and end dates are separate.
-  [YangMao step-by-step guide](https://ymtuan.live/en/blog/tencent-tokenhub-newuser) · New Tencent Cloud TokenHub users · Enable and claim in the console/model square; the quota is shared at root-account level — 1M tokens total for language models, not 1M per model. · [Official terms](https://cloud.tencent.com/document/product/1823/130053) · Verified: 2026-12-05
-
-- [WeChat CloudBase · AI growth plan 1B](https://ymtuan.live/en/free-ai#wechat-cloudbase-aigrowth) — Phase 2 to Dec 31: approved registrants via the designated mini-program/cloud-dev channel get 1B credits valid 6 months, limited to that source — not a general API or coding-assistant quota.
-  Phase-2 registrants via designated mini-program/cloud-dev source · Register via the designated mini-program/cloud-dev channel; check the 6-month validity once approved. · [Official terms](https://docs.cloudbase.net/ai/ai-inspire-plan) · Verified: 2026-12-07
 
 ## Published article links
 
