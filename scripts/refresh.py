@@ -69,6 +69,14 @@ def checked_url(value):
     return value.replace("(", "%28").replace(")", "%29")
 
 
+def checked_offer_source(value):
+    source = checked_url(value)
+    host = (urlsplit(source).hostname or "").rstrip(".")
+    if host == "ymtuan.live" or host.endswith(".ymtuan.live"):
+        raise ValueError("Offer source must be an external official URL")
+    return source
+
+
 def checked_date(value):
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
         raise ValueError("Expected an explicit verification date")
@@ -136,7 +144,11 @@ class Directory(HTMLParser):
         if tag == "dd":
             self.capture = (tag, "fact", [])
         if tag == "a" and "ym-free__go" not in classes and "ym-free__tut" not in classes:
-            self.card["source"] = checked_url(attrs.get("href", ""))
+            unknown = [style for style in classes if style.startswith("ym-free__")]
+            if unknown:
+                raise ValueError(f"Unknown offer link class: {' '.join(unknown)}")
+            source = checked_offer_source(attrs.get("href", ""))
+            self.card.setdefault("source", source)
 
     def handle_data(self, text):
         if self.capture:
@@ -153,6 +165,8 @@ class Directory(HTMLParser):
                 self.card[field] = value
             self.capture = None
         if tag == "article" and self.card is not None:
+            if not self.card.get("source"):
+                raise ValueError(f"Offer {self.card['slug']} missing official source link")
             self.cards.append(self.card)
             self.card = None
 

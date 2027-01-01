@@ -49,3 +49,5 @@ Install the yangmao-public skill from skills/yangmao-public in https://github.co
 
 - 内容工具与 Skills：**免费 AI 额度 Skill** · [X 长文写作 Skill](https://github.com/PigeonAI-Yang/x-article-creator) · [发布助手](https://github.com/PigeonAI-Yang/yangmao-publisher)
 - Magpie 插件：[Codex 图片瘦身](https://github.com/PigeonAI-Yang/yangmao-magpie-image-slim) · [Devin 图片缓存](https://github.com/PigeonAI-Yang/yangmao-magpie-devin-image-history)
+
+维护目录快照时运行 `python scripts/refresh.py`；脚本会强制校验每张免费 AI 卡片有明确官方外链，遇到未登记的站内链接类会直接失败。
