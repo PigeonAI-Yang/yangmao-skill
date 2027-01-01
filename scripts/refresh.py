@@ -135,7 +135,7 @@ class Directory(HTMLParser):
                 self.capture = (tag, field, [])
         if tag == "dd":
             self.capture = (tag, "fact", [])
-        if tag == "a" and "ym-free__go" not in classes:
+        if tag == "a" and "ym-free__go" not in classes and "ym-free__tut" not in classes:
             self.card["source"] = checked_url(attrs.get("href", ""))
 
     def handle_data(self, text):
